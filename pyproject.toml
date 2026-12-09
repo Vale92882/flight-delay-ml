@@ -8,6 +8,7 @@ dependencies = [
     "autogluon-tabular[all]>=1.6.1",
     "duckdb==2.0.0",
     "huggingface-hub>=1.33.0",
+    "imbalanced-learn>=0.14.2",
     "ipykernel==7.4.0",
     "ipython>=9.17.1",
     "matplotlib==3.11.2",
